@@ -1,0 +1,11 @@
+Started by user [8mha:////4MM9yg2YWqv2KArvNxq8/6BykWie3FkXN1ecc8ApEyQtAAAAmR+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAzeEgZe/dLi1CL94ozSpIzEXADeAbsJwgAAAA==[0mshubham kumar
+Running as SYSTEM
+Building in workspace /var/jenkins_home/workspace/FirstJob
+[FirstJob] $ /bin/sh -xe /tmp/jenkins2985173872673923690.sh
++ echo Hello, Jenkins!
+Hello, Jenkins!
++ mkdir -p my_first_folder
++ pwd
++ echo Folder created: /var/jenkins_home/workspace/FirstJob/my_first_folder
+Folder created: /var/jenkins_home/workspace/FirstJob/my_first_folder
+Finished: SUCCESS

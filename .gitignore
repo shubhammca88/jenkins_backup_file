@@ -1,0 +1,29 @@
+# Docker runtime
+.env
+docker-compose.override.yml
+
+# Jenkins sensitive data
+jenkins_backup/secrets/
+jenkins_backup/identity.key.enc
+jenkins_backup/secret.key*
+jenkins_backup/credentials.xml
+
+# Jenkins runtime/cache files
+jenkins_backup/caches/
+jenkins_backup/logs/
+jenkins_backup/war/
+jenkins_backup/workspace/
+jenkins_backup/.lastStarted
+jenkins_backup/.owner
+jenkins_backup/copy_reference_file.log
+jenkins_backup/queue.xml.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo

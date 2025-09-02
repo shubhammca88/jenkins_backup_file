@@ -1,0 +1,18 @@
+# Keep only essential config files
+jenkins_backup/workspace
+jenkins_backup/logs  
+jenkins_backup/war
+jenkins_backup/caches
+jenkins_backup/fingerprints
+jenkins_backup/updates
+jenkins_backup/jenkins_home/workspace
+jenkins_backup/jenkins_home/logs
+jenkins_backup/jenkins_home/war
+jenkins_backup/jenkins_home/caches
+jenkins_backup/jenkins_home/fingerprints
+jenkins_backup/jenkins_home/updates
+
+# OS files
+.DS_Store
+Thumbs.db
+.git
