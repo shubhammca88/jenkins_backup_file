@@ -7,6 +7,10 @@ jenkins_backup/secrets/
 jenkins_backup/identity.key.enc
 jenkins_backup/secret.key*
 jenkins_backup/credentials.xml
+jenkins_backup/users/config.xml*
+/home/shubham/backup_file/jenkins_backup/users
+
+*config.xml*
 
 # Jenkins runtime/cache files
 jenkins_backup/caches/
